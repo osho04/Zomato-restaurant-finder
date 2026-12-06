@@ -5,6 +5,7 @@ import { describePreferences, formatCount } from "@/lib/format";
 import type { ApiError, Meta, RecommendationResponse } from "@/lib/types";
 
 import { NOT_AI_MARKER, RestaurantCard } from "./RestaurantCard";
+import { ThemeSwitcher } from "./ThemeSwitcher";
 import { ChipList, NoticeBanner, SecondaryButton, Skeleton } from "./ui/display";
 
 export const FALLBACK_NOTICE = "AI explanations unavailable right now. Picks are ranked by rating.";
@@ -16,11 +17,14 @@ export { NOT_AI_MARKER };
 
 export function Hero({ note }: { note: string }) {
   return (
-    <header className="flex flex-col gap-2">
-      <h1 className="text-headline-lg-mobile font-bold text-balance text-on-surface sm:text-headline-lg">
-        Find your next <span className="text-accent">favourite table</span>
-      </h1>
-      <p className="text-body-md text-on-surface-secondary">{note}</p>
+    <header className="flex items-start justify-between gap-4">
+      <div className="flex min-w-0 flex-col gap-2">
+        <h1 className="text-headline-lg-mobile font-semibold text-balance text-on-surface sm:text-headline-lg">
+          Find your next <span className="text-accent italic">favourite table</span>
+        </h1>
+        <p className="text-body-md text-on-surface-secondary">{note}</p>
+      </div>
+      <ThemeSwitcher />
     </header>
   );
 }
@@ -60,8 +64,13 @@ export function Welcome({ stats, onOpenFilters }: { stats: Meta["stats"]; onOpen
       </dl>
       <ol className="grid grid-cols-1 gap-4 md:grid-cols-3">
         {STEPS.map(({ icon: Icon, title, text }) => (
-          <li key={title} className="flex flex-col gap-2 rounded-lg border border-border bg-surface p-6">
-            <Icon className="size-5.5 text-accent" aria-hidden />
+          <li
+            key={title}
+            className="flex flex-col gap-2 rounded-lg border border-border bg-surface p-6 transition-[transform,border-color,box-shadow] duration-200 ease-(--ease-state) hover:-translate-y-0.5 hover:border-border-strong hover:shadow-lg hover:shadow-shade"
+          >
+            <span className="inline-flex size-10 items-center justify-center rounded-full bg-accent-tint">
+              <Icon className="size-5 text-accent" aria-hidden />
+            </span>
             <h3 className="text-headline-sm font-semibold text-on-surface">{title}</h3>
             <p className="text-body-md text-pretty text-on-surface-secondary">{text}</p>
           </li>

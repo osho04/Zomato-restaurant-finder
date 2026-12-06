@@ -3,18 +3,19 @@
 /* Table Finder design system (stitch_table_finder_bangalore/table_finder_design_system.md).
    Each token becomes a Tailwind utility: bg-surface, text-on-surface-secondary, rounded-lg … */
 @theme {
-  --color-canvas: #0f0f12;
-  --color-surface: #17171c;
-  --color-surface-raised: #1f1f26;
-  --color-border: #2a2a33;
-  --color-border-strong: #3a3a45;
-  --color-on-surface: #f4f4f5;
-  --color-on-surface-secondary: #a1a1aa;
-  --color-on-surface-muted: #71717a;
+  /* Dark (default). Warm charcoal rather than blue-grey, so food photos and reds sit well. */
+  --color-canvas: #131011;
+  --color-surface: #1b1718;
+  --color-surface-raised: #241f20;
+  --color-border: #332c2d;
+  --color-border-strong: #463d3e;
+  --color-on-surface: #f6f1ee;
+  --color-on-surface-secondary: #b5aba7;
+  --color-on-surface-muted: #877d79;
   --color-accent: #e23744;
   --color-accent-hover: #f04d59;
-  --color-accent-tint: #410007;
-  --color-on-accent: #0d0d0d;
+  --color-accent-tint: #3e0b11;
+  --color-on-accent: #120a0b;
   --color-on-accent-tint: #ffdad8;
   --color-rating-high: #22c55e;
   --color-rating-high-tint: #0e2918;
@@ -28,8 +29,10 @@
   --color-warning-tint: #2c1e05;
   --color-error: #ef4444;
   --color-error-tint: #331010;
+  --color-shade: rgb(0 0 0 / 0.45);
 
-  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-dm-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-fraunces), ui-serif, Georgia, serif;
   --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
 
   --radius-sm: 8px;
@@ -75,10 +78,116 @@
   }
 }
 
+/* ---------------------------------------------------------------- Themes
+   <html data-theme> picks one (set before paint by the script in app/layout.tsx).
+   Each theme overrides the same tokens, so every utility follows it. No violet anywhere. */
+
+[data-theme="light"] {
+  color-scheme: light;
+  --color-canvas: #f7f4f0;
+  --color-surface: #ffffff;
+  --color-surface-raised: #f2ede7;
+  --color-border: #e4ddd5;
+  --color-border-strong: #cdc2b6;
+  --color-on-surface: #1c1917;
+  --color-on-surface-secondary: #5e5550;
+  --color-on-surface-muted: #847970;
+  --color-accent: #c81e33;
+  --color-accent-hover: #ab182b;
+  --color-accent-tint: #fde3e3;
+  --color-on-accent: #ffffff;
+  --color-on-accent-tint: #7a0f1c;
+  --color-rating-high: #15803d;
+  --color-rating-high-tint: #dcfce7;
+  --color-rating-mid: #b45309;
+  --color-rating-mid-tint: #fef3c7;
+  --color-rating-low: #b91c1c;
+  --color-rating-low-tint: #fee2e2;
+  --color-info: #1d4ed8;
+  --color-info-tint: #e0eaff;
+  --color-warning: #b45309;
+  --color-warning-tint: #fef3c7;
+  --color-error: #b91c1c;
+  --color-error-tint: #fee2e2;
+  --color-shade: rgb(60 40 25 / 0.14);
+}
+
+/* Masala: roasted-spice dark with a turmeric/saffron accent. */
+[data-theme="masala"] {
+  color-scheme: dark;
+  --color-canvas: #1b130e;
+  --color-surface: #241a13;
+  --color-surface-raised: #2f2219;
+  --color-border: #3f2f23;
+  --color-border-strong: #554131;
+  --color-on-surface: #fbf1e4;
+  --color-on-surface-secondary: #cdb9a4;
+  --color-on-surface-muted: #9c8773;
+  --color-accent: #f0a020;
+  --color-accent-hover: #f7b544;
+  --color-accent-tint: #3f2a07;
+  --color-on-accent: #1b130e;
+  --color-on-accent-tint: #ffe0a8;
+  --color-rating-high: #4ade80;
+  --color-rating-high-tint: #102a19;
+  --color-rating-mid: #fcd34d;
+  --color-rating-mid-tint: #33270a;
+  --color-rating-low: #f87171;
+  --color-rating-low-tint: #3a1512;
+  --color-info: #7dd3fc;
+  --color-info-tint: #12283a;
+  --color-warning: #fcd34d;
+  --color-warning-tint: #33270a;
+  --color-error: #f87171;
+  --color-error-tint: #3a1512;
+  --color-shade: rgb(0 0 0 / 0.5);
+}
+
+/* Filter Coffee: chicory cream with an espresso-copper accent. */
+[data-theme="coffee"] {
+  color-scheme: light;
+  --color-canvas: #f3e9dc;
+  --color-surface: #fcf7f0;
+  --color-surface-raised: #efe3d3;
+  --color-border: #e1d0ba;
+  --color-border-strong: #c9b294;
+  --color-on-surface: #2a1b12;
+  --color-on-surface-secondary: #67503f;
+  --color-on-surface-muted: #8d7562;
+  --color-accent: #8a4b22;
+  --color-accent-hover: #733d1a;
+  --color-accent-tint: #f2dcc5;
+  --color-on-accent: #fff8f0;
+  --color-on-accent-tint: #5a2e12;
+  --color-rating-high: #166534;
+  --color-rating-high-tint: #dcf3e2;
+  --color-rating-mid: #a16207;
+  --color-rating-mid-tint: #fbefc9;
+  --color-rating-low: #b42318;
+  --color-rating-low-tint: #fbe1dc;
+  --color-info: #1e4f8a;
+  --color-info-tint: #e2ebf5;
+  --color-warning: #a16207;
+  --color-warning-tint: #fbefc9;
+  --color-error: #b42318;
+  --color-error-tint: #fbe1dc;
+  --color-shade: rgb(70 40 15 / 0.16);
+}
+
 @layer base {
   html {
     color-scheme: dark;
     background: var(--color-canvas);
+    transition: background-color 200ms var(--ease-state);
+  }
+
+  /* Headings use the display face; Fraunces' soft optical size suits large type. */
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    font-optical-sizing: auto;
+    letter-spacing: -0.01em;
   }
 
   body {
@@ -126,7 +235,7 @@
     width: 18px;
     height: 18px;
     border-radius: 999px;
-    background: var(--color-on-surface);
+    background: var(--color-surface);
     border: 3px solid var(--color-accent);
     transition: transform 120ms var(--ease-state);
   }
@@ -135,7 +244,7 @@
     width: 14px;
     height: 14px;
     border-radius: 999px;
-    background: var(--color-on-surface);
+    background: var(--color-surface);
     border: 3px solid var(--color-accent);
   }
 

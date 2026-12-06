@@ -116,7 +116,7 @@ export function TableFinder({ meta }: { meta: Meta }) {
         <button
           type="button"
           onClick={() => setDrawerOpen(true)}
-          className="inline-flex items-center gap-1.5 rounded-full border border-border bg-surface-raised px-3 py-1.5 text-label-md font-medium text-on-surface"
+          className="inline-flex min-h-11 items-center gap-1.5 rounded-full border border-border bg-surface-raised px-4 py-1.5 text-label-md font-medium text-on-surface transition-transform duration-150 active:scale-[0.97]"
         >
           <SlidersHorizontal className="size-4 text-accent" aria-hidden />
           Filters
@@ -159,7 +159,7 @@ export function TableFinder({ meta }: { meta: Meta }) {
                 type="button"
                 onClick={() => setDrawerOpen(false)}
                 aria-label="Close filters"
-                className="inline-flex size-8 items-center justify-center rounded-full border border-border bg-surface-raised text-on-surface-secondary hover:text-on-surface"
+                className="inline-flex size-11 items-center justify-center rounded-full border border-border bg-surface-raised text-on-surface-secondary hover:text-on-surface"
               >
                 <X className="size-4.5" aria-hidden />
               </button>
@@ -169,7 +169,7 @@ export function TableFinder({ meta }: { meta: Meta }) {
         </div>
       </Dialog>
 
-      <main className="flex max-w-4xl flex-col gap-6 px-4 py-6 sm:px-8 sm:py-8 lg:px-12">
+      <main className="mx-auto flex w-full max-w-4xl flex-col gap-6 px-4 py-6 sm:px-8 sm:py-8 lg:px-12">
         <Hero note={meta.header_note} />
         <p className="sr-only" aria-live="polite">
           {announcement(status)}
@@ -213,7 +213,7 @@ function Brand({ name, compact = false }: { name: string; compact?: boolean }) {
       >
         <Utensils className={compact ? "size-4" : "size-4.5"} aria-hidden />
       </span>
-      <span className={`font-semibold text-on-surface ${compact ? "text-label-lg" : "text-headline-sm"}`}>
+      <span className="font-display text-headline-sm font-semibold text-on-surface">
         {name}
       </span>
     </span>

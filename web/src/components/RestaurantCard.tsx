@@ -81,10 +81,8 @@ export function RestaurantCard({
       aria-labelledby={`restaurant-${r.id}`}
       data-top={top || undefined}
       className={cn(
-        "flex flex-col gap-4 rounded-lg border bg-surface p-4 transition-colors duration-120 sm:p-6 [overflow-wrap:anywhere]",
-        top
-          ? "border-accent shadow-[inset_0_1px_0_rgb(226_55_68/0.35)]"
-          : "border-border hover:border-border-strong",
+        "flex flex-col gap-4 rounded-lg border bg-surface p-4 transition-[transform,border-color,box-shadow] duration-200 ease-(--ease-state) hover:-translate-y-0.5 hover:shadow-lg hover:shadow-shade sm:p-6 [overflow-wrap:anywhere]",
+        top ? "border-accent shadow-md shadow-shade" : "border-border hover:border-border-strong",
       )}
     >
       <header className="flex items-start justify-between gap-4">

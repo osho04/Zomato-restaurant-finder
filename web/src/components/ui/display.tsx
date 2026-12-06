@@ -73,7 +73,7 @@ export function PrimaryButton({
       {...props}
       aria-busy={loading || undefined}
       className={cn(
-        "inline-flex w-full items-center justify-center gap-2 rounded-md bg-accent px-6 py-3 text-label-lg font-semibold text-on-accent transition-colors duration-120 hover:bg-accent-hover focus-visible:outline-offset-2 disabled:cursor-not-allowed disabled:opacity-60",
+        "inline-flex min-h-11 w-full cursor-pointer items-center justify-center gap-2 rounded-md bg-accent px-6 py-3 text-label-lg font-semibold text-on-accent shadow-sm shadow-shade transition-[background-color,transform,box-shadow] duration-150 ease-(--ease-state) hover:-translate-y-px hover:bg-accent-hover hover:shadow-md active:translate-y-0 active:scale-[0.98] focus-visible:outline-offset-2 disabled:pointer-events-none disabled:opacity-60",
         className,
       )}
     >
@@ -93,7 +93,7 @@ export function SecondaryButton({
       type="button"
       {...props}
       className={cn(
-        "inline-flex items-center gap-1.5 rounded-full border border-border bg-surface-raised px-3 py-1.5 text-label-md font-medium text-on-surface transition-colors duration-120 hover:border-border-strong",
+        "inline-flex min-h-11 cursor-pointer items-center gap-1.5 rounded-full border border-border bg-surface-raised px-4 py-1.5 text-label-md font-medium text-on-surface transition-[border-color,transform] duration-150 ease-(--ease-state) hover:-translate-y-px hover:border-border-strong active:translate-y-0 active:scale-[0.97] sm:min-h-9",
         className,
       )}
     >
