@@ -348,7 +348,7 @@ The prompt builder, LLM client package, validator, fallback and their tests.
 **Goal:** anyone can clone the repo, build the data and run the app (milestone **M4**).
 
 ### Tasks
-- [ ] `README.md` with: what the project is, setup (venv, install, `.env`), `python scripts/build_data.py`, `streamlit run app/streamlit_app.py`, the CLI, running tests and the eval, the config reference and known limitations (Bangalore only, static data snapshot).
+- [x] `README.md` with: what the project is, setup (venv, install, `.env`), `python scripts/build_data.py`, `streamlit run app/streamlit_app.py`, the CLI, running tests and the eval, the config reference and known limitations (Bangalore only, static data snapshot).
 - [ ] Update `architecture.md` §11: change "Proposed" to "Confirmed" for each decision and note any changes made during the build.
 - [ ] Update `problemStatement.md` with the confirmed dataset numbers and the resolved open decisions.
 - [ ] Mark every phase complete in this file's progress tracker.
