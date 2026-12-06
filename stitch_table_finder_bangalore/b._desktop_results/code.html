@@ -1,0 +1,487 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Table Finder — Top Picks in Koramangala</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'canvas': '#0F0F12',
+        'surface': '#17171C',
+        'surface-raised': '#1F1F26',
+        'border': '#2A2A33',
+        'on-surface': '#F4F4F5',
+        'on-surface-secondary': '#A1A1AA',
+        'on-surface-muted': '#71717A',
+        'accent': '#E23744',
+        'accent-hover': '#F04D59',
+        'accent-tint': '#410007',
+        'on-accent': '#0D0D0D',
+        'on-accent-tint': '#FFDAD8',
+        'rating-high': '#22C55E',
+        'rating-high-tint': '#0E2918',
+        'rating-mid': '#F59E0B',
+        'rating-mid-tint': '#2C1E05',
+        'rating-low': '#EF4444',
+        'rating-low-tint': '#331010',
+        'rating-new': '#71717A',
+        'info': '#60A5FA',
+        'info-tint': '#132136',
+        'warning': '#F59E0B',
+        'warning-tint': '#2C1E05',
+        'error': '#EF4444',
+        'error-tint': '#331010',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'headline': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', fontWeight: '500' }],
+        'mono-sm': ['13px', { lineHeight: '20px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-canvas text-on-surface font-body antialiased">
+
+  <div class="min-h-[1024px] grid grid-cols-1 lg:grid-cols-[360px_1fr]" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Sidebar: PreferenceForm -->
+    <aside data-component-id="sidebar" data-component-type="sidebar" data-component-variant="desktop" class="bg-surface border-r border-border p-gutter-lg flex flex-col gap-gutter-lg">
+      <div class="flex items-center justify-between border-b border-border pb-gutter-md">
+        <div class="flex items-center gap-2.5">
+          <span class="inline-flex items-center justify-center w-8 h-8 rounded-md bg-accent text-on-accent">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">restaurant</span>
+          </span>
+          <span class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Table Finder</span>
+        </div>
+        <span class="px-2.5 py-0.5 rounded-full bg-surface-raised border border-border text-label-sm text-on-surface-secondary" data-design-text-token="label-sm">BLR</span>
+      </div>
+
+      <form data-component-id="preference-form" data-component-type="form" data-component-variant="preferences" class="flex flex-col gap-gutter-md flex-1">
+        <div>
+          <h2 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Your preferences</h2>
+          <p class="text-body-md text-on-surface-secondary mt-0.5" data-design-text-token="body-md">Tell us what you fancy.</p>
+        </div>
+
+        <!-- Neighbourhood -->
+        <label data-component-id="input-field-select" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5">
+          <span class="text-label-md text-on-surface" data-design-text-token="label-md">Neighbourhood</span>
+          <div class="relative flex items-center">
+            <span class="material-symbols-outlined text-[18px] text-on-surface-secondary absolute left-3 pointer-events-none" aria-hidden="true">search</span>
+            <input type="text" value="Koramangala" placeholder="Search neighbourhood…" class="w-full pl-9 pr-9 py-2.5 rounded-md bg-surface-raised border border-border text-body-md text-on-surface placeholder:text-on-surface-secondary focus:border-accent focus:ring-2 focus:ring-accent focus:outline-none">
+            <span class="material-symbols-outlined text-[18px] text-on-surface-secondary absolute right-3 pointer-events-none" aria-hidden="true">expand_more</span>
+          </div>
+        </label>
+
+        <!-- Budget for two -->
+        <div data-component-id="segmented-control" data-component-type="segmented-control" data-component-variant="budget" class="flex flex-col gap-1.5">
+          <span class="text-label-md text-on-surface" data-design-text-token="label-md">Budget for two</span>
+          <div role="radiogroup" aria-label="Budget for two" class="grid grid-cols-3 p-1 rounded-full bg-surface-raised border border-border">
+            <button type="button" role="radio" aria-checked="false" class="py-1.5 px-3 rounded-full text-label-md text-on-surface-secondary hover:text-on-surface transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent" data-design-text-token="label-md">Low</button>
+            <button type="button" role="radio" aria-checked="true" class="py-1.5 px-3 rounded-full bg-accent text-on-accent font-semibold text-label-md transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent" data-design-text-token="label-md">Medium</button>
+            <button type="button" role="radio" aria-checked="false" class="py-1.5 px-3 rounded-full text-label-md text-on-surface-secondary hover:text-on-surface transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent" data-design-text-token="label-md">High</button>
+          </div>
+          <p class="text-label-sm text-on-surface-secondary" data-design-text-token="label-sm">Low: up to ₹300 · Medium: ₹301–600 · High: over ₹600</p>
+        </div>
+
+        <!-- Cuisines with removable chips -->
+        <div class="flex flex-col gap-1.5">
+          <span class="text-label-md text-on-surface" data-design-text-token="label-md">Cuisines</span>
+          <div class="min-h-10 px-2.5 py-2 rounded-md bg-surface-raised border border-border flex flex-wrap items-center gap-1.5 focus-within:border-accent focus-within:ring-2 focus-within:ring-accent">
+            <span data-component-id="chip-input" data-component-type="chip" data-component-variant="input" class="inline-flex items-center gap-1 pl-2.5 pr-1.5 py-0.5 rounded-full bg-surface border border-border text-on-surface font-label text-label-md">
+              <span data-design-text-token="label-md">North Indian</span>
+              <button type="button" aria-label="Remove North Indian" class="inline-flex items-center justify-center w-4 h-4 rounded-full text-on-surface-secondary hover:text-on-surface">
+                <span class="material-symbols-outlined text-[13px]" aria-hidden="true">close</span>
+              </button>
+            </span>
+            <span data-component-id="chip-input" data-component-type="chip" data-component-variant="input" class="inline-flex items-center gap-1 pl-2.5 pr-1.5 py-0.5 rounded-full bg-surface border border-border text-on-surface font-label text-label-md">
+              <span data-design-text-token="label-md">Chinese</span>
+              <button type="button" aria-label="Remove Chinese" class="inline-flex items-center justify-center w-4 h-4 rounded-full text-on-surface-secondary hover:text-on-surface">
+                <span class="material-symbols-outlined text-[13px]" aria-hidden="true">close</span>
+              </button>
+            </span>
+            <input type="text" placeholder="Add cuisine…" class="flex-1 min-w-[80px] bg-transparent border-0 p-0 text-label-md text-on-surface placeholder:text-on-surface-secondary focus:ring-0 focus:outline-none">
+          </div>
+        </div>
+
+        <!-- Minimum rating -->
+        <div class="flex flex-col gap-1.5">
+          <div class="flex items-center justify-between">
+            <label for="min-rating" class="text-label-md text-on-surface" data-design-text-token="label-md">Minimum rating</label>
+            <span class="text-label-md text-on-surface tabular-nums font-semibold" data-design-text-token="label-md">4.5</span>
+          </div>
+          <input id="min-rating" type="range" min="0" max="5" step="0.1" value="4.5" class="w-full accent-accent bg-surface-raised rounded-full h-1.5 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+          <div class="flex justify-between text-label-sm text-on-surface-secondary tabular-nums" data-design-text-token="label-sm">
+            <span>0.0 (Any)</span>
+            <span>5.0</span>
+          </div>
+        </div>
+
+        <!-- Nice to have -->
+        <div class="flex flex-col gap-2">
+          <span class="text-label-md text-on-surface" data-design-text-token="label-md">Nice to have</span>
+          <div class="flex flex-wrap gap-2">
+            <button data-component-id="pill-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="true" type="button" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-accent-tint border border-accent text-on-accent-tint font-label text-label-md transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+              <span class="material-symbols-outlined text-[14px] text-accent" aria-hidden="true">check</span>
+              <span data-design-text-token="label-md">Family-friendly</span>
+            </button>
+            <button data-component-id="pill-filter-unselected" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-raised border border-border text-on-surface-secondary hover:text-on-surface font-label text-label-md transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+              <span data-design-text-token="label-md">Quick service</span>
+            </button>
+            <button data-component-id="pill-filter-unselected" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-raised border border-border text-on-surface-secondary hover:text-on-surface font-label text-label-md transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+              <span data-design-text-token="label-md">Outdoor seating</span>
+            </button>
+            <button data-component-id="pill-filter-unselected" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-raised border border-border text-on-surface-secondary hover:text-on-surface font-label text-label-md transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+              <span data-design-text-token="label-md">Good for groups</span>
+            </button>
+            <button data-component-id="pill-filter-unselected" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-raised border border-border text-on-surface-secondary hover:text-on-surface font-label text-label-md transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+              <span data-design-text-token="label-md">Great desserts</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Anything else? -->
+        <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+          <div class="flex items-center justify-between">
+            <span class="text-label-md text-on-surface" data-design-text-token="label-md">Anything else?</span>
+            <span class="text-label-sm text-on-surface-secondary tabular-nums" data-design-text-token="label-sm">22 / 120</span>
+          </div>
+          <input type="text" value="quiet, family-friendly" placeholder="e.g. quiet, good for a date" class="w-full px-3.5 py-2.5 rounded-md bg-surface-raised border border-border text-body-md text-on-surface placeholder:text-on-surface-secondary focus:border-accent focus:ring-2 focus:ring-accent focus:outline-none">
+        </label>
+
+        <!-- Include new / unrated places -->
+        <div data-component-id="toggle-switch" data-component-type="toggle" data-component-variant="default" class="flex items-center justify-between gap-gutter-md py-1">
+          <span class="text-body-md text-on-surface" data-design-text-token="body-md">Include new / unrated places</span>
+          <button type="button" role="switch" aria-checked="true" aria-label="Include new or unrated places" class="relative inline-flex items-center h-6 w-11 shrink-0 cursor-pointer rounded-full border border-transparent bg-accent transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-surface">
+            <span class="translate-x-5 pointer-events-none inline-block h-5 w-5 transform rounded-full bg-on-surface transition duration-state-change"></span>
+          </button>
+        </div>
+
+        <div class="mt-auto pt-gutter-sm">
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-md bg-accent hover:bg-accent-hover text-on-accent font-label text-label-lg transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-surface">
+            <span data-design-text-token="label-lg">Get recommendations</span>
+          </button>
+        </div>
+      </form>
+    </aside>
+
+    <!-- Main Content: Results -->
+    <main class="p-gutter-xl lg:px-section lg:py-gutter-xl flex flex-col gap-gutter-lg max-w-4xl">
+      <!-- Hero Header -->
+      <header class="flex flex-col gap-2">
+        <h1 class="font-headline text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+          Find your next <span class="text-accent">favourite table</span>
+        </h1>
+        <p class="text-body-md text-on-surface-secondary" data-design-text-token="body-md">
+          Covers restaurants in Bangalore. Data from a static Zomato dataset snapshot.
+        </p>
+      </header>
+
+      <!-- Results Header -->
+      <section aria-label="Results summary" class="flex flex-col gap-gutter-sm pt-2 border-t border-border">
+        <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Top picks in Koramangala</h2>
+        <div class="flex flex-wrap items-center gap-2">
+          <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-3 py-1 rounded-full bg-surface-raised border border-border text-on-surface-secondary font-label text-label-md" data-design-text-token="label-md">Medium budget</span>
+          <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-3 py-1 rounded-full bg-surface-raised border border-border text-on-surface-secondary font-label text-label-md" data-design-text-token="label-md">North Indian, Chinese</span>
+          <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-3 py-1 rounded-full bg-surface-raised border border-border text-on-surface-secondary font-label text-label-md tabular-nums" data-design-text-token="label-md">Rated 4.0+</span>
+          <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-3 py-1 rounded-full bg-surface-raised border border-border text-on-surface-secondary font-label text-label-md" data-design-text-token="label-md">“quiet, family-friendly”</span>
+        </div>
+      </section>
+
+      <!-- Info Notice Banner -->
+      <div role="region" aria-label="Filter adjustment notice" data-component-id="banner-info" data-component-type="banner" data-component-variant="info" class="flex items-start gap-gutter-md p-gutter-md rounded-md bg-info-tint border border-info/30 text-on-surface">
+        <span class="material-symbols-outlined text-[20px] text-info shrink-0 mt-0.5" aria-hidden="true">info</span>
+        <p class="text-body-md text-on-surface" data-design-text-token="body-md">
+          Minimum rating lowered from 4.5 to 4.0
+        </p>
+      </div>
+
+      <!-- AI Summary Panel -->
+      <div data-component-id="summary-panel" data-component-type="card" data-component-variant="summary" class="bg-surface-raised border border-border rounded-lg p-gutter-lg flex flex-col gap-1.5">
+        <span class="text-label-sm text-on-accent-tint tracking-wider uppercase font-semibold" data-design-text-token="label-sm">SUMMARY</span>
+        <p class="text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+          These five Koramangala spots pair calm, family-friendly dining rooms with dependable North Indian and Chinese menus near your ₹301–600 budget, including one promising new opening.
+        </p>
+      </div>
+
+      <!-- Ranked Shortlist of 5 Restaurants -->
+      <section aria-label="Recommended restaurants" class="flex flex-col gap-gutter-md">
+        <!-- Rank #1: Top Pick -->
+        <article data-component-id="restaurant-card-top-pick" data-component-type="card" data-component-variant="top-pick" class="bg-surface border border-accent rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-start justify-between gap-gutter-md">
+            <div class="flex items-start gap-gutter-md min-w-0">
+              <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-accent text-on-accent font-label text-label-lg tabular-nums shrink-0 mt-0.5" data-design-text-token="label-lg">1</span>
+              <div class="min-w-0">
+                <div class="flex flex-wrap items-center gap-2 mb-1">
+                  <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Truffles</h3>
+                  <span class="px-2.5 py-0.5 rounded-full bg-accent-tint border border-accent text-on-accent-tint font-label text-label-sm" data-design-text-token="label-sm">Top pick</span>
+                </div>
+                <p class="flex items-center gap-1.5 text-label-md text-on-surface-secondary" data-design-text-token="label-md">
+                  <span class="material-symbols-outlined text-[15px] text-accent shrink-0" aria-hidden="true">location_on</span>
+                  <span>Koramangala 5th Block · 93/A, A Wing, 4th B Cross</span>
+                </p>
+              </div>
+            </div>
+            <div class="flex flex-col items-end gap-0.5 shrink-0">
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-rating-high-tint border border-rating-high/30 text-rating-high font-label text-label-md tabular-nums">
+                <span class="material-symbols-outlined text-[14px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span data-design-text-token="label-md">4.5</span>
+              </span>
+              <span class="text-label-sm text-on-surface-secondary tabular-nums" data-design-text-token="label-sm">1,840 votes</span>
+            </div>
+          </header>
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="px-3 py-1 rounded-full bg-surface-raised border border-border text-on-surface-secondary font-label text-label-md" data-design-text-token="label-md">North Indian</span>
+            <span class="px-3 py-1 rounded-full bg-surface-raised border border-border text-on-surface-secondary font-label text-label-md" data-design-text-token="label-md">Chinese</span>
+            <span class="px-3 py-1 rounded-full bg-surface-raised border border-border text-on-surface-secondary font-label text-label-md" data-design-text-token="label-md">Cafe</span>
+          </div>
+          <div class="bg-surface-raised border border-border rounded-md p-gutter-md flex flex-col gap-1.5">
+            <span class="text-label-sm text-on-surface-secondary tracking-wider uppercase" data-design-text-token="label-sm">WHY IT FITS</span>
+            <p class="text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+              A reliable Koramangala 5th Block favourite with spacious booth seating that works well for families. Consistent North Indian and Chinese comfort plates keep two diners comfortably under ₹600.
+            </p>
+          </div>
+          <footer class="flex flex-wrap items-center justify-between gap-gutter-sm pt-2 border-t border-border">
+            <span class="text-label-md text-on-surface font-semibold tabular-nums" data-design-text-token="label-md">₹550 for two</span>
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-raised text-on-surface-secondary font-label text-label-sm" data-design-text-token="label-sm">
+                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">event_available</span>
+                Table booking
+              </span>
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-raised text-on-surface-secondary font-label text-label-sm" data-design-text-token="label-sm">
+                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">shopping_bag</span>
+                Online order
+              </span>
+            </div>
+          </footer>
+        </article>
+
+        <!-- Rank #2: Standard -->
+        <article data-component-id="restaurant-card-standard" data-component-type="card" data-component-variant="standard" class="bg-surface border border-border rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-start justify-between gap-gutter-md">
+            <div class="flex items-start gap-gutter-md min-w-0">
+              <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-surface-raised border border-border text-on-surface-secondary font-label text-label-lg tabular-nums shrink-0 mt-0.5" data-design-text-token="label-lg">2</span>
+              <div class="min-w-0">
+                <h3 class="font-headline text-headline-sm text-on-surface mb-1" data-design-text-token="headline-sm">Empire Restaurant</h3>
+                <p class="flex items-center gap-1.5 text-label-md text-on-surface-secondary" data-design-text-token="label-md">
+                  <span class="material-symbols-outlined text-[15px] text-on-surface-secondary shrink-0" aria-hidden="true">location_on</span>
+                  <span>Koramangala 5th Block · 103, Industrial Area</span>
+                </p>
+              </div>
+            </div>
+            <div class="flex flex-col items-end gap-0.5 shrink-0">
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-rating-high-tint border border-rating-high/30 text-rating-high font-label text-label-md tabular-nums">
+                <span class="material-symbols-outlined text-[14px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span data-design-text-token="label-md">4.3</span>
+              </span>
+              <span class="text-label-sm text-on-surface-secondary tabular-nums" data-design-text-token="label-sm">1,245 votes</span>
+            </div>
+          </header>
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="px-3 py-1 rounded-full bg-surface-raised border border-border text-on-surface-secondary font-label text-label-md" data-design-text-token="label-md">North Indian</span>
+            <span class="px-3 py-1 rounded-full bg-surface-raised border border-border text-on-surface-secondary font-label text-label-md" data-design-text-token="label-md">Mughlai</span>
+            <span class="px-3 py-1 rounded-full bg-surface-raised border border-border text-on-surface-secondary font-label text-label-md" data-design-text-token="label-md">Chinese</span>
+          </div>
+          <div class="bg-surface-raised border border-border rounded-md p-gutter-md flex flex-col gap-1.5">
+            <span class="text-label-sm text-on-surface-secondary tracking-wider uppercase" data-design-text-token="label-sm">WHY IT FITS</span>
+            <p class="text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+              Upstairs family dining section stays noticeably calmer than the ground floor, making it easy to talk over dinner. Known for quick service and generous North Indian gravies.
+            </p>
+          </div>
+          <footer class="flex flex-wrap items-center justify-between gap-gutter-sm pt-2 border-t border-border">
+            <span class="text-label-md text-on-surface font-semibold tabular-nums" data-design-text-token="label-md">₹600 for two</span>
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-raised text-on-surface-secondary font-label text-label-sm" data-design-text-token="label-sm">
+                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">shopping_bag</span>
+                Online order
+              </span>
+            </div>
+          </footer>
+        </article>
+
+        <!-- Rank #3: Standard (Amber rating) -->
+        <article data-component-id="restaurant-card-standard" data-component-type="card" data-component-variant="standard" class="bg-surface border border-border rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-start justify-between gap-gutter-md">
+            <div class="flex items-start gap-gutter-md min-w-0">
+              <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-surface-raised border border-border text-on-surface-secondary font-label text-label-lg tabular-nums shrink-0 mt-0.5" data-design-text-token="label-lg">3</span>
+              <div class="min-w-0">
+                <h3 class="font-headline text-headline-sm text-on-surface mb-1" data-design-text-token="headline-sm">Beijing Bites</h3>
+                <p class="flex items-center gap-1.5 text-label-md text-on-surface-secondary" data-design-text-token="label-md">
+                  <span class="material-symbols-outlined text-[15px] text-on-surface-secondary shrink-0" aria-hidden="true">location_on</span>
+                  <span>Koramangala 7th Block · 123, 80 Feet Road</span>
+                </p>
+              </div>
+            </div>
+            <div class="flex flex-col items-end gap-0.5 shrink-0">
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-rating-mid-tint border border-rating-mid/30 text-rating-mid font-label text-label-md tabular-nums">
+                <span class="material-symbols-outlined text-[14px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span data-design-text-token="label-md">3.9</span>
+              </span>
+              <span class="text-label-sm text-on-surface-secondary tabular-nums" data-design-text-token="label-sm">618 votes</span>
+            </div>
+          </header>
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="px-3 py-1 rounded-full bg-surface-raised border border-border text-on-surface-secondary font-label text-label-md" data-design-text-token="label-md">Chinese</span>
+            <span class="px-3 py-1 rounded-full bg-surface-raised border border-border text-on-surface-secondary font-label text-label-md" data-design-text-token="label-md">Asian</span>
+          </div>
+          <div class="bg-surface-raised border border-border rounded-md p-gutter-md flex flex-col gap-1.5">
+            <span class="text-label-sm text-on-surface-secondary tracking-wider uppercase" data-design-text-token="label-sm">WHY IT FITS</span>
+            <p class="text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+              Quiet neighbourhood Chinese spot with warm lighting and classic Indo-Chinese staples. Portions are easy to share across a family table without stretching the budget.
+            </p>
+          </div>
+          <footer class="flex flex-wrap items-center justify-between gap-gutter-sm pt-2 border-t border-border">
+            <span class="text-label-md text-on-surface font-semibold tabular-nums" data-design-text-token="label-md">₹500 for two</span>
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-raised text-on-surface-secondary font-label text-label-sm" data-design-text-token="label-sm">
+                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">event_available</span>
+                Table booking
+              </span>
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-raised text-on-surface-secondary font-label text-label-sm" data-design-text-token="label-sm">
+                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">shopping_bag</span>
+                Online order
+              </span>
+            </div>
+          </footer>
+        </article>
+
+        <!-- Rank #4: Unrated / New + No AI Explanation + Missing Cost -->
+        <article data-component-id="restaurant-card-unrated" data-component-type="card" data-component-variant="unrated" class="bg-surface border border-border rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-start justify-between gap-gutter-md">
+            <div class="flex items-start gap-gutter-md min-w-0">
+              <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-surface-raised border border-border text-on-surface-secondary font-label text-label-lg tabular-nums shrink-0 mt-0.5" data-design-text-token="label-lg">4</span>
+              <div class="min-w-0">
+                <h3 class="font-headline text-headline-sm text-on-surface mb-1" data-design-text-token="headline-sm">Naru Noodle Bar</h3>
+                <p class="flex items-center gap-1.5 text-label-md text-on-surface-secondary" data-design-text-token="label-md">
+                  <span class="material-symbols-outlined text-[15px] text-on-surface-secondary shrink-0" aria-hidden="true">location_on</span>
+                  <span>Koramangala 4th Block · 12, 1st Main Road</span>
+                </p>
+              </div>
+            </div>
+            <div class="flex flex-col items-end gap-0.5 shrink-0">
+              <span class="inline-flex items-center px-2.5 py-1 rounded-full bg-surface-raised border border-border text-on-surface-secondary font-label text-label-md" data-design-text-token="label-md">New</span>
+              <span class="text-label-sm text-on-surface-secondary" data-design-text-token="label-sm">no rating yet</span>
+            </div>
+          </header>
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="px-3 py-1 rounded-full bg-surface-raised border border-border text-on-surface-secondary font-label text-label-md" data-design-text-token="label-md">Chinese</span>
+            <span class="px-3 py-1 rounded-full bg-surface-raised border border-border text-on-surface-secondary font-label text-label-md" data-design-text-token="label-md">Asian</span>
+          </div>
+          <div class="bg-surface-raised border border-border rounded-md p-gutter-md flex flex-col gap-1.5">
+            <span class="text-label-sm text-on-surface-secondary tracking-wider uppercase" data-design-text-token="label-sm">AT A GLANCE</span>
+            <p class="text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+              Newly opened hand-pulled noodle and broth kitchen in Koramangala 4th Block with calm evening service.
+            </p>
+          </div>
+          <p class="text-label-sm text-on-surface-secondary" data-design-text-token="label-sm">Not AI-explained: added from the rating ranking.</p>
+          <footer class="flex flex-wrap items-center justify-between gap-gutter-sm pt-2 border-t border-border">
+            <span class="text-label-md text-on-surface-secondary" data-design-text-token="label-md">Cost not listed</span>
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-raised text-on-surface-secondary font-label text-label-sm" data-design-text-token="label-sm">
+                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">event_available</span>
+                Table booking
+              </span>
+            </div>
+          </footer>
+        </article>
+
+        <!-- Rank #5: Standard -->
+        <article data-component-id="restaurant-card-standard" data-component-type="card" data-component-variant="standard" class="bg-surface border border-border rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-start justify-between gap-gutter-md">
+            <div class="flex items-start gap-gutter-md min-w-0">
+              <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-surface-raised border border-border text-on-surface-secondary font-label text-label-lg tabular-nums shrink-0 mt-0.5" data-design-text-token="label-lg">5</span>
+              <div class="min-w-0">
+                <h3 class="font-headline text-headline-sm text-on-surface mb-1" data-design-text-token="headline-sm">Gramin</h3>
+                <p class="flex items-center gap-1.5 text-label-md text-on-surface-secondary" data-design-text-token="label-md">
+                  <span class="material-symbols-outlined text-[15px] text-on-surface-secondary shrink-0" aria-hidden="true">location_on</span>
+                  <span>Koramangala 7th Block · 108, Raheja Arcade</span>
+                </p>
+              </div>
+            </div>
+            <div class="flex flex-col items-end gap-0.5 shrink-0">
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-rating-high-tint border border-rating-high/30 text-rating-high font-label text-label-md tabular-nums">
+                <span class="material-symbols-outlined text-[14px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span data-design-text-token="label-md">4.4</span>
+              </span>
+              <span class="text-label-sm text-on-surface-secondary tabular-nums" data-design-text-token="label-sm">980 votes</span>
+            </div>
+          </header>
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="px-3 py-1 rounded-full bg-surface-raised border border-border text-on-surface-secondary font-label text-label-md" data-design-text-token="label-md">North Indian</span>
+            <span class="px-3 py-1 rounded-full bg-surface-raised border border-border text-on-surface-secondary font-label text-label-md" data-design-text-token="label-md">Vegetarian</span>
+          </div>
+          <div class="bg-surface-raised border border-border rounded-md p-gutter-md flex flex-col gap-1.5">
+            <span class="text-label-sm text-on-surface-secondary tracking-wider uppercase" data-design-text-token="label-sm">WHY IT FITS</span>
+            <p class="text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+              Homestyle North Indian vegetarian kitchen tucked inside Raheja Arcade, praised for calm pacing and attentive service for family dinners.
+            </p>
+          </div>
+          <footer class="flex flex-wrap items-center justify-between gap-gutter-sm pt-2 border-t border-border">
+            <span class="text-label-md text-on-surface font-semibold tabular-nums" data-design-text-token="label-md">₹450 for two</span>
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-raised text-on-surface-secondary font-label text-label-sm" data-design-text-token="label-sm">
+                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">shopping_bag</span>
+                Online order
+              </span>
+            </div>
+          </footer>
+        </article>
+      </section>
+    </main>
+  </div>
+
+
+
+</body></html>

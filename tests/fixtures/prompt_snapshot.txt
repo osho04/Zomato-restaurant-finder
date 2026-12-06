@@ -1,0 +1,19 @@
+PROMPT_VERSION=1
+<user_preferences>
+location: Indiranagar
+budget: medium (₹301–600 for two)
+cuisines: Italian, Continental
+minimum rating: 4.0
+additional: family-friendly, not too loud
+</user_preferences>
+
+<relaxations_applied>
+none
+</relaxations_applied>
+
+<candidates>
+[{"ref":"R1","name":"Toscana","location":"Indiranagar","cuisines":["Italian","Pizza"],"rating":4.3,"votes":812,"cost_for_two":550,"rest_types":["Casual Dining"],"listing_types":["Dine-out"],"book_table":true,"online_order":true,"dishes_liked":["Tiramisu"],"reviews":["Lovely, quiet place."]},
+{"ref":"R2","name":"Café Nuevo","location":"Indiranagar","cuisines":["Cafe"],"rating":null,"note":"unrated (new)","votes":0,"cost_for_two":400,"listing_types":["Dine-out"],"book_table":false,"online_order":false}]
+</candidates>
+
+Return the top 2.

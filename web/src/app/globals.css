@@ -1,0 +1,155 @@
+@import "tailwindcss";
+
+/* Table Finder design system (stitch_table_finder_bangalore/table_finder_design_system.md).
+   Each token becomes a Tailwind utility: bg-surface, text-on-surface-secondary, rounded-lg … */
+@theme {
+  --color-canvas: #0f0f12;
+  --color-surface: #17171c;
+  --color-surface-raised: #1f1f26;
+  --color-border: #2a2a33;
+  --color-border-strong: #3a3a45;
+  --color-on-surface: #f4f4f5;
+  --color-on-surface-secondary: #a1a1aa;
+  --color-on-surface-muted: #71717a;
+  --color-accent: #e23744;
+  --color-accent-hover: #f04d59;
+  --color-accent-tint: #410007;
+  --color-on-accent: #0d0d0d;
+  --color-on-accent-tint: #ffdad8;
+  --color-rating-high: #22c55e;
+  --color-rating-high-tint: #0e2918;
+  --color-rating-mid: #f59e0b;
+  --color-rating-mid-tint: #2c1e05;
+  --color-rating-low: #ef4444;
+  --color-rating-low-tint: #331010;
+  --color-info: #60a5fa;
+  --color-info-tint: #132136;
+  --color-warning: #f59e0b;
+  --color-warning-tint: #2c1e05;
+  --color-error: #ef4444;
+  --color-error-tint: #331010;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+
+  --text-headline-lg: 40px;
+  --text-headline-lg--line-height: 48px;
+  --text-headline-lg--letter-spacing: -0.5px;
+  --text-headline-lg-mobile: 28px;
+  --text-headline-lg-mobile--line-height: 34px;
+  --text-headline-lg-mobile--letter-spacing: -0.4px;
+  --text-headline-md: 24px;
+  --text-headline-md--line-height: 32px;
+  --text-headline-md--letter-spacing: -0.25px;
+  --text-headline-sm: 20px;
+  --text-headline-sm--line-height: 28px;
+  --text-headline-sm--letter-spacing: -0.2px;
+  --text-body-lg: 16px;
+  --text-body-lg--line-height: 24px;
+  --text-body-md: 15px;
+  --text-body-md--line-height: 22px;
+  --text-label-lg: 15px;
+  --text-label-lg--line-height: 20px;
+  --text-label-md: 13px;
+  --text-label-md--line-height: 18px;
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 16px;
+
+  --ease-state: cubic-bezier(0, 0, 0.58, 1);
+  --ease-enter: cubic-bezier(0.2, 0, 0, 1);
+  --ease-exit: cubic-bezier(0.3, 0, 1, 1);
+
+  --animate-shimmer: shimmer 1.6s linear infinite;
+
+  @keyframes shimmer {
+    0% {
+      background-position: 200% 0;
+    }
+    100% {
+      background-position: -200% 0;
+    }
+  }
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+    background: var(--color-canvas);
+  }
+
+  body {
+    @apply bg-canvas font-sans text-body-md text-on-surface antialiased;
+  }
+
+  ::selection {
+    background: var(--color-accent-tint);
+    color: var(--color-on-accent-tint);
+  }
+
+  /* One focus ring everywhere: crisp 2px accent, keyboard only. */
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+}
+
+@utility skeleton {
+  background: linear-gradient(
+    90deg,
+    var(--color-surface-raised) 25%,
+    var(--color-border) 50%,
+    var(--color-surface-raised) 75%
+  );
+  background-size: 200% 100%;
+  animation: var(--animate-shimmer);
+}
+
+/* Native range input styled to the design: thin track, accent fill and thumb. */
+@utility range-input {
+  appearance: none;
+  height: 6px;
+  border-radius: 999px;
+  cursor: pointer;
+  background: linear-gradient(
+    to right,
+    var(--color-accent) 0 var(--fill, 0%),
+    var(--color-surface-raised) var(--fill, 0%) 100%
+  );
+  border: 1px solid var(--color-border);
+
+  &::-webkit-slider-thumb {
+    appearance: none;
+    width: 18px;
+    height: 18px;
+    border-radius: 999px;
+    background: var(--color-on-surface);
+    border: 3px solid var(--color-accent);
+    transition: transform 120ms var(--ease-state);
+  }
+
+  &::-moz-range-thumb {
+    width: 14px;
+    height: 14px;
+    border-radius: 999px;
+    background: var(--color-on-surface);
+    border: 3px solid var(--color-accent);
+  }
+
+  &:active::-webkit-slider-thumb {
+    transform: scale(1.12);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

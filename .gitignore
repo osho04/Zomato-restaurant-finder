@@ -1,0 +1,28 @@
+# Raw download (~550 MB) is reproducible via scripts/build_data.py; the processed Parquet is
+# committed because the deployed API needs it at startup (docs/deployment-plan.md, B1).
+/data/raw/
+
+# Secrets
+.env
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Tooling caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

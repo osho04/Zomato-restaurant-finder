@@ -1,0 +1,235 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Table Finder — No Matches</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'canvas': '#0F0F12',
+        'surface': '#17171C',
+        'surface-raised': '#1F1F26',
+        'border': '#2A2A33',
+        'on-surface': '#F4F4F5',
+        'on-surface-secondary': '#A1A1AA',
+        'on-surface-muted': '#71717A',
+        'accent': '#E23744',
+        'accent-hover': '#F04D59',
+        'accent-tint': '#410007',
+        'on-accent': '#0D0D0D',
+        'on-accent-tint': '#FFDAD8',
+        'rating-high': '#22C55E',
+        'rating-high-tint': '#0E2918',
+        'rating-mid': '#F59E0B',
+        'rating-mid-tint': '#2C1E05',
+        'rating-low': '#EF4444',
+        'rating-low-tint': '#331010',
+        'rating-new': '#71717A',
+        'info': '#60A5FA',
+        'info-tint': '#132136',
+        'warning': '#F59E0B',
+        'warning-tint': '#2C1E05',
+        'error': '#EF4444',
+        'error-tint': '#331010',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'headline': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', fontWeight: '500' }],
+        'mono-sm': ['13px', { lineHeight: '20px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-canvas text-on-surface font-body antialiased">
+
+  <div class="min-h-[1024px] grid grid-cols-1 lg:grid-cols-[360px_1fr]" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Sidebar: PreferenceForm -->
+    <aside data-component-id="sidebar" data-component-type="sidebar" data-component-variant="desktop" class="bg-surface border-r border-border p-gutter-lg flex flex-col gap-gutter-lg">
+      <div class="flex items-center justify-between border-b border-border pb-gutter-md">
+        <div class="flex items-center gap-2.5">
+          <span class="inline-flex items-center justify-center w-8 h-8 rounded-md bg-accent text-on-accent">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">restaurant</span>
+          </span>
+          <span class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Table Finder</span>
+        </div>
+        <span class="px-2.5 py-0.5 rounded-full bg-surface-raised border border-border text-label-sm text-on-surface-secondary" data-design-text-token="label-sm">BLR</span>
+      </div>
+
+      <form data-component-id="preference-form" data-component-type="form" data-component-variant="preferences" class="flex flex-col gap-gutter-md flex-1">
+        <div>
+          <h2 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Your preferences</h2>
+          <p class="text-body-md text-on-surface-secondary mt-0.5" data-design-text-token="body-md">Tell us what you fancy.</p>
+        </div>
+
+        <label data-component-id="input-field-select" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5">
+          <span class="text-label-md text-on-surface" data-design-text-token="label-md">Neighbourhood</span>
+          <div class="relative flex items-center">
+            <span class="material-symbols-outlined text-[18px] text-on-surface-secondary absolute left-3 pointer-events-none" aria-hidden="true">search</span>
+            <input type="text" value="BTM" class="w-full pl-9 pr-9 py-2.5 rounded-md bg-surface-raised border border-border text-body-md text-on-surface focus:border-accent focus:ring-2 focus:ring-accent focus:outline-none">
+            <span class="material-symbols-outlined text-[18px] text-on-surface-secondary absolute right-3 pointer-events-none" aria-hidden="true">expand_more</span>
+          </div>
+        </label>
+
+        <div data-component-id="segmented-control" data-component-type="segmented-control" data-component-variant="budget" class="flex flex-col gap-1.5">
+          <span class="text-label-md text-on-surface" data-design-text-token="label-md">Budget for two</span>
+          <div role="radiogroup" aria-label="Budget for two" class="grid grid-cols-3 p-1 rounded-full bg-surface-raised border border-border">
+            <button type="button" role="radio" aria-checked="true" class="py-1.5 px-3 rounded-full bg-accent text-on-accent font-semibold text-label-md" data-design-text-token="label-md">Low</button>
+            <button type="button" role="radio" aria-checked="false" class="py-1.5 px-3 rounded-full text-label-md text-on-surface-secondary" data-design-text-token="label-md">Medium</button>
+            <button type="button" role="radio" aria-checked="false" class="py-1.5 px-3 rounded-full text-label-md text-on-surface-secondary" data-design-text-token="label-md">High</button>
+          </div>
+          <p class="text-label-sm text-on-surface-secondary" data-design-text-token="label-sm">Low: up to ₹300 · Medium: ₹301–600 · High: over ₹600</p>
+        </div>
+
+        <div class="flex flex-col gap-1.5">
+          <span class="text-label-md text-on-surface" data-design-text-token="label-md">Cuisines</span>
+          <div class="min-h-10 px-2.5 py-2 rounded-md bg-surface-raised border border-border flex flex-wrap items-center gap-1.5">
+            <span class="inline-flex items-center gap-1 pl-2.5 pr-1.5 py-0.5 rounded-full bg-surface border border-border text-on-surface font-label text-label-md">
+              <span data-design-text-token="label-md">Japanese</span>
+              <span class="material-symbols-outlined text-[13px] text-on-surface-secondary" aria-hidden="true">close</span>
+            </span>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-1.5">
+          <div class="flex items-center justify-between">
+            <label for="min-rating" class="text-label-md text-on-surface" data-design-text-token="label-md">Minimum rating</label>
+            <span class="text-label-md text-on-surface tabular-nums font-semibold" data-design-text-token="label-md">4.8</span>
+          </div>
+          <input id="min-rating" type="range" min="0" max="5" step="0.1" value="4.8" class="w-full accent-accent bg-surface-raised rounded-full h-1.5">
+          <div class="flex justify-between text-label-sm text-on-surface-secondary tabular-nums" data-design-text-token="label-sm">
+            <span>0.0 (Any)</span>
+            <span>5.0</span>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-2">
+          <span class="text-label-md text-on-surface" data-design-text-token="label-md">Nice to have</span>
+          <div class="flex flex-wrap gap-2">
+            <button type="button" aria-pressed="false" class="px-3 py-1 rounded-full bg-surface-raised border border-border text-on-surface-secondary font-label text-label-md" data-design-text-token="label-md">Family-friendly</button>
+            <button type="button" aria-pressed="false" class="px-3 py-1 rounded-full bg-surface-raised border border-border text-on-surface-secondary font-label text-label-md" data-design-text-token="label-md">Quick service</button>
+            <button type="button" aria-pressed="true" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-accent-tint border border-accent text-on-accent-tint font-label text-label-md">
+              <span class="material-symbols-outlined text-[14px] text-accent" aria-hidden="true">check</span>
+              <span data-design-text-token="label-md">Outdoor seating</span>
+            </button>
+            <button type="button" aria-pressed="false" class="px-3 py-1 rounded-full bg-surface-raised border border-border text-on-surface-secondary font-label text-label-md" data-design-text-token="label-md">Good for groups</button>
+            <button type="button" aria-pressed="false" class="px-3 py-1 rounded-full bg-surface-raised border border-border text-on-surface-secondary font-label text-label-md" data-design-text-token="label-md">Great desserts</button>
+          </div>
+        </div>
+
+        <label class="flex flex-col gap-1.5">
+          <div class="flex items-center justify-between">
+            <span class="text-label-md text-on-surface" data-design-text-token="label-md">Anything else?</span>
+            <span class="text-label-sm text-on-surface-secondary tabular-nums" data-design-text-token="label-sm">0 / 120</span>
+          </div>
+          <input type="text" placeholder="e.g. quiet, good for a date" class="w-full px-3.5 py-2.5 rounded-md bg-surface-raised border border-border text-body-md text-on-surface placeholder:text-on-surface-secondary">
+        </label>
+
+        <div class="flex items-center justify-between gap-gutter-md py-1">
+          <span class="text-body-md text-on-surface" data-design-text-token="body-md">Include new / unrated places</span>
+          <button type="button" role="switch" aria-checked="false" aria-label="Include new or unrated places" class="relative inline-flex items-center h-6 w-11 shrink-0 rounded-full border border-border bg-surface-raised">
+            <span class="translate-x-0.5 inline-block h-5 w-5 rounded-full bg-on-surface-secondary"></span>
+          </button>
+        </div>
+
+        <div class="mt-auto pt-gutter-sm">
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-md bg-accent hover:bg-accent-hover text-on-accent font-label text-label-lg transition-colors">
+            <span data-design-text-token="label-lg">Get recommendations</span>
+          </button>
+        </div>
+      </form>
+    </aside>
+
+    <!-- Main Content: No Results State -->
+    <main class="p-gutter-xl lg:px-section lg:py-gutter-xl flex flex-col gap-gutter-lg max-w-4xl">
+      <header class="flex flex-col gap-2">
+        <h1 class="font-headline text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+          Find your next <span class="text-accent">favourite table</span>
+        </h1>
+        <p class="text-body-md text-on-surface-secondary" data-design-text-token="body-md">
+          Covers restaurants in Bangalore. Data from a static Zomato dataset snapshot.
+        </p>
+      </header>
+
+      <!-- Results Header -->
+      <section aria-label="Search criteria" class="flex flex-col gap-gutter-sm pt-2 border-t border-border">
+        <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">No picks found in BTM</h2>
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="inline-flex items-center px-3 py-1 rounded-full bg-surface-raised border border-border text-on-surface-secondary font-label text-label-md" data-design-text-token="label-md">Low budget</span>
+          <span class="inline-flex items-center px-3 py-1 rounded-full bg-surface-raised border border-border text-on-surface-secondary font-label text-label-md" data-design-text-token="label-md">Japanese</span>
+          <span class="inline-flex items-center px-3 py-1 rounded-full bg-surface-raised border border-border text-on-surface-secondary font-label text-label-md tabular-nums" data-design-text-token="label-md">Rated 4.8+</span>
+          <span class="inline-flex items-center px-3 py-1 rounded-full bg-surface-raised border border-border text-on-surface-secondary font-label text-label-md" data-design-text-token="label-md">Outdoor seating</span>
+        </div>
+      </section>
+
+      <!-- Empty NoticeBanner -->
+      <div role="region" aria-label="No matches found" data-component-id="banner-empty" data-component-type="banner" data-component-variant="empty" class="flex items-start gap-gutter-md p-gutter-lg rounded-lg bg-surface border border-border text-on-surface">
+        <span class="material-symbols-outlined text-[24px] text-on-surface-secondary shrink-0 mt-0.5" aria-hidden="true">search_off</span>
+        <div class="flex flex-col gap-gutter-sm">
+          <p class="text-body-lg text-on-surface" data-design-text-token="body-lg">
+            No matches this time. Try another neighbourhood or budget, or remove the cuisine or rating filter.
+          </p>
+          <p class="text-body-md text-on-surface-secondary" data-design-text-token="body-md">
+            Popular neighbourhoods: <span class="text-on-surface">Koramangala, Indiranagar, HSR Layout, Jayanagar, Whitefield</span>
+          </p>
+        </div>
+      </div>
+    </main>
+  </div>
+
+
+
+</body></html>

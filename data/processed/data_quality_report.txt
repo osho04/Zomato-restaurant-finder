@@ -1,0 +1,65 @@
+Data-quality report
+===================
+
+Row counts per step:
+  raw                           51,717
+  dropped: null location            21
+  dropped: empty name                0
+  after cleaning                51,696
+  after dedup                   12,446
+  final                         12,446
+
+Invalid raw values (set to null/empty, never guessed):
+  rating                             0
+  cost_for_two                       0
+  reviews_list (malformed)           0
+
+Missing rate per column (null, or empty list):
+  id                              0.0%
+  name                            0.0%
+  address                         0.0%
+  location                        0.0%
+  areas                           0.0%
+  cuisines                        0.1%
+  cuisines_norm                   0.1%
+  rest_types                      0.4%
+  listing_types                   0.0%
+  rating                         24.2%
+  votes                           0.0%
+  cost_for_two                    0.5%
+  budget_band                     0.5%
+  online_order                    0.0%
+  book_table                      0.0%
+  dishes_liked                   62.8%
+  review_snippets                19.8%
+  score                           0.0%
+
+Rating (rated only): mean 3.625
+  p5                              2.90
+  p25                             3.30
+  p50                             3.70
+  p75                             3.90
+  p95                             4.30
+
+Cost for two (INR):
+  p5                               150
+  p25                              250
+  p50                              400
+  p75                              600
+  p95                            1,200
+  max                            6,000
+
+Rows per budget band:
+  low (≤300)                     5,125
+  medium (301–600)               4,856
+  high (>600)                    2,408
+  unknown cost                      57
+
+Unique values:
+  locations                         93
+  areas                             30
+  cuisines                         107
+  restaurant names               8,759
+
+Warnings:
+  none

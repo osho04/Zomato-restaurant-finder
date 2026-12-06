@@ -1,0 +1,47 @@
+# Theme and client settings for the Streamlit app. Streamlit reads this file because it sits
+# next to the entry script, whichever folder the app is started from.
+# Colours, fonts and radii follow the Table Finder design system
+# (stitch_table_finder_bangalore/table_finder_design_system.md); app/style.css uses the same values.
+
+[theme]
+base = "dark"
+primaryColor = "#E23744"
+backgroundColor = "#0F0F12"
+secondaryBackgroundColor = "#1F1F26"
+textColor = "#F4F4F5"
+borderColor = "#2A2A33"
+linkColor = "#F04D59"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap, sans-serif"
+codeFont = "JetBrains Mono:https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap, monospace"
+codeBackgroundColor = "#1F1F26"
+baseFontSize = 15
+baseRadius = "12px"
+buttonRadius = "12px"
+showWidgetBorder = true
+
+# Alert colours: st.info is blue, st.warning yellow/orange, st.error red.
+blueColor = "#60A5FA"
+blueBackgroundColor = "#132136"
+blueTextColor = "#F4F4F5"
+yellowColor = "#F59E0B"
+yellowBackgroundColor = "#2C1E05"
+yellowTextColor = "#F4F4F5"
+orangeColor = "#F59E0B"
+orangeBackgroundColor = "#2C1E05"
+orangeTextColor = "#F4F4F5"
+redColor = "#EF4444"
+redBackgroundColor = "#331010"
+redTextColor = "#F4F4F5"
+greenColor = "#22C55E"
+greenBackgroundColor = "#0E2918"
+
+[theme.sidebar]
+backgroundColor = "#17171C"
+secondaryBackgroundColor = "#1F1F26"
+borderColor = "#2A2A33"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
